@@ -24,6 +24,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += \
     update_engine_client
 
+# Audio
+PRODUCT_PACKAGES += \
+    MtkInCallService
+
 # Boot Control
 PRODUCT_PACKAGES += \
     android.hardware.boot@1.2-mtkimpl \
