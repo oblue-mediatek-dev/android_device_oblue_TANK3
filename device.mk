@@ -147,6 +147,11 @@ PRODUCT_PACKAGES += \
     init.sensor_2_0.rc \
     ueventd.mt6895.rc
 
+# Set permissive for bringup
+PRODUCT_PACKAGES += \
+    set_permissive.rc \
+    set_permissive.sh
+
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 31
 

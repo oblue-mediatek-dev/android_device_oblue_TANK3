@@ -158,6 +158,9 @@ BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT := true
 # Security patch level
 VENDOR_SECURITY_PATCH := 2023-10-05
 
+# Set permissive for bringup
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/set_permissive/sepolicy
+
 # Verified Boot
 BOARD_AVB_ENABLE := true
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
