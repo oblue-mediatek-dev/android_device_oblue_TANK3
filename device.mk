@@ -84,12 +84,31 @@ PRODUCT_COPY_FILES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
+    fstab.enableswap \
     fstab.mt6895 \
     fstab.mt6895.vendor_ramdisk \
-    init.recovery.mt6895.rc
+    init.recovery.mt6895.rc \
+    init_conninfra.rc \
+    init.aee.rc \
+    init.cgroup.rc \
+    init.connectivity.rc \
+    init.connectivity.common.rc \
+    init.modem.rc \
+    init.mt6895.rc \
+    init.mt6895.usb.rc \
+    init.mtkgki.rc \
+    init.project.rc \
+    init.sensor_2_0.rc \
+    init.recovery.mt6895.rc \
+    ueventd.mt6895.rc
 
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 31
+
+# Modules
+PRODUCT_PACKAGES += \
+    init.insmod.sh \
+    init.insmod.mt6895.cfg
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
