@@ -88,10 +88,8 @@ PRODUCT_PACKAGES += \
     fstab.mt6895 \
     fstab.mt6895.vendor_ramdisk \
     init.recovery.mt6895.rc \
-    init_conninfra.rc \
     init.cgroup.rc \
     init.connectivity.rc \
-    init.connectivity.common.rc \
     init.modem.rc \
     init.mt6895.rc \
     init.mt6895.usb.rc \
