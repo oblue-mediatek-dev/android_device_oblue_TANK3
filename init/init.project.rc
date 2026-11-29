@@ -1,1 +1,138 @@
 # MTK project .rc configure
+
+on post-fs-data
+    # Stereo flashlight
+    chmod 0666 /sys/bus/i2c/drivers/flashlights-lm3643/ledinit
+    chmod 0666 /sys/bus/i2c/drivers/flashlights-lm3643/ledmode
+    chmod 0666 /sys/bus/i2c/drivers/flashlights-lm3643/led1en
+    chmod 0666 /sys/bus/i2c/drivers/flashlights-lm3643/led2en
+    chmod 0666 /sys/bus/i2c/drivers/flashlights-lm3643/led1duty
+    chmod 0666 /sys/bus/i2c/drivers/flashlights-lm3643/led2duty
+    chown system /sys/bus/i2c/drivers/flashlights-lm3643/ledinit
+    chown system /sys/bus/i2c/drivers/flashlights-lm3643/ledmode
+    chown system /sys/bus/i2c/drivers/flashlights-lm3643/led1en
+    chown system /sys/bus/i2c/drivers/flashlights-lm3643/led2en
+    chown system /sys/bus/i2c/drivers/flashlights-lm3643/led1duty
+    chown system /sys/bus/i2c/drivers/flashlights-lm3643/led2duty
+
+    # Camping lamp
+    chmod 0666 /dev/camping_lightdev
+    chown system /dev/camping_lightdev
+    chmod 0666 /sys/bus/platform/drivers/camping_lightdev/camping_light_mode
+    chown system /sys/bus/platform/drivers/camping_lightdev/camping_light_mode
+    chmod 0666 /sys/bus/platform/drivers/camping_lightdev/camping_light_duty
+    chown system /sys/bus/platform/drivers/camping_lightdev/camping_light_duty
+    chmod 0666 /dev/camping_light_v2dev
+    chown system /dev/camping_light_v2dev
+    chmod 0666 /sys/bus/platform/drivers/camping_light_v2dev/camping_light_mode
+    chown system /sys/bus/platform/drivers/camping_light_v2dev/camping_light_mode
+    chmod 0666 /sys/bus/platform/drivers/camping_lightdev/camping_light_duty
+    chown system /sys/bus/platform/drivers/camping_lightdev/camping_light_duty
+
+    # Infrared light
+    chmod 0666 /dev/ir_lightdev
+    chown system /dev/ir_lightdev
+
+    # Two-color light
+    chmod 0666 /sys/devices/virtual/flashlight_core/flashlight/flashlight_torch
+    chown system /sys/devices/virtual/flashlight_core/flashlight/flashlight_torch
+
+    # Lampbelt LEDs
+    chmod 0666 /dev/lampbelt_leds
+    chown system /dev/lampbelt_leds
+
+    # Aging test
+    chmod 0666 /sys/charger_sys/charger_sys
+    chown system /sys/charger_sys/charger_sys
+
+    # Red/Blue LEDs
+    chmod 0666 /dev/redblue_leddev
+    chown system /dev/redblue_leddev
+
+    # RGB LED AW2033
+    chmod 0666 /sys/class/leds/red/brightness
+    chmod 0666 /sys/class/leds/green/brightness
+    chmod 0666 /sys/class/leds/blue/brightness
+    chmod 0666 /sys/class/leds/red/blink
+    chmod 0666 /sys/class/leds/green/blink
+    chmod 0666 /sys/class/leds/blue/blink
+    chown system /sys/class/leds/red/brightness
+    chown system /sys/class/leds/green/brightness
+    chown system /sys/class/leds/blue/brightness
+    chown system /sys/class/leds/red/blink
+    chown system /sys/class/leds/green/blink
+    chown system /sys/class/leds/blue/blink
+
+    # Projector
+    chmod 0666 /dev/projector
+    chown system /dev/projector
+    chmod 0666 /dev/ttyS2
+    chown system /dev/ttyS2
+    chmod 0666 /sys/motherboard_number/uart_en
+    chown system /sys/motherboard_number/uart_en
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_swi
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_swi
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_err
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_err
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_rdma_abnormal_cnt
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_rdma_abnormal_cnt
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_mode
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_mode
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_rgb_current
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_rgb_current
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_pitch_setting
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_pitch_setting
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_fan_en
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_fan_en
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_name
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_name
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_temp
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_temp
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_log
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_log
+
+    # AW SmartPA calibration
+    mkdir /mnt/vendor/persist/factory 0666 root system
+    mkdir /mnt/vendor/persist/factory/audio 0666 root system
+    chmod 0666 /mnt/vendor/persist/factory/audio/aw_cali.bin
+    chown root system /mnt/vendor/persist/factory/audio/aw_cali.bin
+    chmod 0666 /sys/class/smartpa/re25_calib
+    chown root system /sys/class/smartpa/re25_calib
+
+    # Laser ranging
+    chmod 0666 /dev/laser_ranging
+    chown system /dev/laser_ranging
+    chmod 0666 /sys/bus/platform/drivers/laser_ranging/laser_ranging_mode
+    chown system /sys/bus/platform/drivers/laser_ranging/laser_ranging_mode
+    chmod 0666 /dev/ttyS1
+    chown system /dev/ttyS1
+
+
+on property:sys.boot_completed=1
+    # Projector (re-apply at boot)
+    chmod 0666 /dev/projector
+    chown system /dev/projector
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_leddis
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_leddis
+    chmod 0666 /sys/bus/spi/drivers/fpga_spi/projector_sys_status
+    chown system /sys/bus/spi/drivers/fpga_spi/projector_sys_status
+    chmod 0666 /proc/driver/agold_other_device_info
+    chown system /proc/driver/agold_other_device_info
+
+    # Red/Blue LEDs (re-apply at boot)
+    chmod 0666 /dev/redblue_leddev
+    chown system /dev/redblue_leddev
+
+    # Camping lamp (re-apply at boot)
+    chmod 0666 /dev/camping_lightdev
+    chown system /dev/camping_lightdev
+    chmod 0666 /dev/camping_light_v2dev
+    chown system /dev/camping_light_v2dev
+
+    # Camera read-only (reset again)
+    chmod 0660 /dev/camera-isp
+    chmod 0660 /dev/camera-mem
+    chmod 0660 /dev/camera-dip
+    chown system camera /dev/camera-isp
+    chown system camera /dev/camera-mem
+    chown system camera /dev/camera-dip
