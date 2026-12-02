@@ -24,6 +24,17 @@ if [ ! -f "${HELPER}" ]; then
 fi
 source "${HELPER}"
 
+function blob_fixup() {
+    case "${1}" in
+        vendor/lib/hw/audio.primary.mediatek.so|vendor/lib64/hw/audio.primary.mediatek.so)
+            "${PATCHELF}" --replace-needed libalsautils.so libalsautils-mtk.so "${2}"
+            ;;
+        vendor/lib/libalsautils-mtk.so|vendor/lib64/libalsautils-mtk.so)
+            "${PATCHELF}" --set-soname libalsautils-mtk.so "${2}"
+            ;;
+    esac
+}
+
 # Default to sanitizing the vendor folder before extraction
 CLEAN_VENDOR=true
 

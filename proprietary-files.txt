@@ -134,7 +134,7 @@ vendor/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so
 vendor/lib/libMtkSpeechEnh.so
 vendor/lib/lib_iir.so
 vendor/lib/lib_speech_enh.so
-vendor/lib/libalsautils.so
+vendor/lib/libalsautils.so:vendor/lib/libalsautils-mtk.so
 vendor/lib/libaudiocompensationfilterc.so
 vendor/lib/libaudioloudc.so
 vendor/lib/libaudiosmartpamtk.so
@@ -143,7 +143,6 @@ vendor/lib/libaurisysdemo.so
 vendor/lib/libbessound_hd_mtk_vendor.so
 vendor/lib/libbluetooth_audio_session_mediatek.so
 vendor/lib/libbwc.so
-vendor/lib/libtinycompress.so
 vendor/lib/soundfx/libaudiopreprocessing_mtk.so
 vendor/lib/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib/vendor.mediatek.hardware.audio@7.1.so
@@ -158,7 +157,7 @@ vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so
 vendor/lib64/libMtkSpeechEnh.so
 vendor/lib64/lib_iir.so
 vendor/lib64/lib_speech_enh.so
-vendor/lib64/libalsautils.so
+vendor/lib64/libalsautils.so:vendor/lib64/libalsautils-mtk.so
 vendor/lib64/libaudiocompensationfilterc.so
 vendor/lib64/libaudioloudc.so
 vendor/lib64/libaudiosmartpamtk.so
@@ -167,7 +166,6 @@ vendor/lib64/libaurisysdemo.so
 vendor/lib64/libbessound_hd_mtk_vendor.so
 vendor/lib64/libbluetooth_audio_session_mediatek.so
 vendor/lib64/libbwc.so
-vendor/lib64/libtinycompress.so
 vendor/lib64/soundfx/libaudiopreprocessing_mtk.so
 vendor/lib64/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib64/vendor.mediatek.hardware.audio@7.1.so
