@@ -1,3 +1,21 @@
+# Audio
+aaudio.mmap_policy=2
+aaudio.mmap_exclusive_policy=2
+ro.vendor.mtk_audio_alac_support=1
+ro.vendor.mtk_audio_ape_support=1
+ro.vendor.mtk_audio_tuning_tool_ver=V1
+ro.vendor.mtk_besloudness_support=1
+ro.vendor.mtk_hifiaudio_support=1
+ro.bluetooth.a2dp_offload.supported=true
+persist.bluetooth.a2dp_offload.cap=sbc-aac
+persist.bluetooth.a2dp_offload.disabled=false
+audio.offload.video=true
+audio.offload.min.duration.secs=30
+vendor.audio.usb.super_hifi=true
+vendor.audio.usb.iems.period_us=5000
+vendor.audio.powerhal.power.ul=true
+vendor.audio.powerhal.power.dl=true
+
 # Display
 debug.mediatek.appgamepq_compress=1
 debug.mediatek.disp_decompress=1

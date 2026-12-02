@@ -26,7 +26,28 @@ PRODUCT_PACKAGES_DEBUG += \
 
 # Audio
 PRODUCT_PACKAGES += \
+    android.hardware.audio.effect@7.0-impl \
+    android.hardware.bluetooth.audio@2.1-impl \
+    android.hardware.soundtrigger@2.3-impl
+
+PRODUCT_PACKAGES += \
+    audio.bluetooth.default \
+    audio.usb.default
+
+PRODUCT_PACKAGES += \
     MtkInCallService
+
+PRODUCT_PACKAGES += \
+    libalsautils \
+    libaudiofoundation.vendor \
+    libbluetooth_audio_session \
+    libbundlewrapper \
+    libdownmix \
+    libdynproc \
+    libeffects \
+    libldnhncr \
+    libreverbwrapper \
+    libvisualizer
 
 # Boot Control
 PRODUCT_PACKAGES += \
@@ -43,8 +64,8 @@ PRODUCT_PACKAGES += \
     android.hardware.memtrack-service.mediatek-mali
 
 PRODUCT_PACKAGES += \
-    android.hardware.graphics.allocator@4.0.vendor \
     android.frameworks.sensorservice@1.0.vendor \
+    android.hardware.graphics.allocator@4.0.vendor \
     libdrm.vendor
 
 # Dynamic Partitions
@@ -61,6 +82,11 @@ PRODUCT_PACKAGES += \
     android.hardware.health@2.1-impl.recovery \
     android.hardware.health@2.1-service
 
+# Modules
+PRODUCT_PACKAGES += \
+    init.insmod.mt6895.cfg \
+    init.insmod.sh
+
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
@@ -68,8 +94,8 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.audio.low_latency.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.low_latency.xml \
     frameworks/native/data/etc/android.hardware.bluetooth_le.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth_le.xml \
-    frameworks/native/data/etc/android.hardware.camera.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.xml \
     frameworks/native/data/etc/android.hardware.camera.flash-autofocus.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.flash-autofocus.xml \
+    frameworks/native/data/etc/android.hardware.camera.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.xml \
     frameworks/native/data/etc/android.hardware.consumerir.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.consumerir.xml \
     frameworks/native/data/etc/android.hardware.faketouch.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.faketouch.xml \
     frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml \
@@ -110,7 +136,6 @@ PRODUCT_PACKAGES += \
     fstab.enableswap \
     fstab.mt6895 \
     fstab.mt6895.vendor_ramdisk \
-    init.recovery.mt6895.rc \
     init.cgroup.rc \
     init.connectivity.rc \
     init.modem.rc \
@@ -118,17 +143,12 @@ PRODUCT_PACKAGES += \
     init.mt6895.usb.rc \
     init.mtkgki.rc \
     init.project.rc \
-    init.sensor_2_0.rc \
     init.recovery.mt6895.rc \
+    init.sensor_2_0.rc \
     ueventd.mt6895.rc
 
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 31
-
-# Modules
-PRODUCT_PACKAGES += \
-    init.insmod.sh \
-    init.insmod.mt6895.cfg
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \

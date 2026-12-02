@@ -17,6 +17,24 @@ $(ALLOCATOR_SYMLINK): $(LOCAL_INSTALLED_MODULE)
 
 ALL_DEFAULT_INSTALLED_MODULES += $(ALLOCATOR_SYMLINK)
 
+AUDIO_PRIMARY_SYMLINK := $(addprefix $(TARGET_OUT_VENDOR)/, \
+    lib/hw/audio.primary.mt6895.so \
+    lib64/hw/audio.primary.mt6895.so)
+$(AUDIO_PRIMARY_SYMLINK): $(LOCAL_INSTALLED_MODULE)
+	@mkdir -p $(dir $@)
+	$(hide) ln -sf audio.primary.mediatek.so $@
+
+ALL_DEFAULT_INSTALLED_MODULES += $(AUDIO_PRIMARY_SYMLINK)
+
+AUDIO_R_SUBMIX_SYMLINK := $(addprefix $(TARGET_OUT_VENDOR)/, \
+    lib/hw/audio.r_submix.mt6895.so \
+    lib64/hw/audio.r_submix.mt6895.so)
+$(AUDIO_R_SUBMIX_SYMLINK): $(LOCAL_INSTALLED_MODULE)
+	@mkdir -p $(dir $@)
+	$(hide) ln -sf audio.r_submix.mediatek.so $@
+
+ALL_DEFAULT_INSTALLED_MODULES += $(AUDIO_R_SUBMIX_SYMLINK)
+
 MT6895_SYMLINK := $(addprefix $(TARGET_OUT_VENDOR)/, $(strip $(shell cat $(DEVICE_PATH)/configs/symlink/mt6895.txt)))
 $(MT6895_SYMLINK): $(LOCAL_INSTALLED_MODULE)
 	@mkdir -p $(dir $@)
