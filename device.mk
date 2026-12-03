@@ -26,7 +26,11 @@ PRODUCT_PACKAGES_DEBUG += \
 
 # Audio
 PRODUCT_PACKAGES += \
+    android.hardware.audio.common@6.0-util.vendor \
+    android.hardware.audio.effect@6.0.vendor \
     android.hardware.audio.effect@7.0-impl \
+    android.hardware.audio@6.0.vendor \
+    android.hardware.audio@7.0-util.vendor \
     android.hardware.bluetooth.audio@2.1-impl \
     android.hardware.soundtrigger@2.3-impl
 
@@ -46,7 +50,9 @@ PRODUCT_PACKAGES += \
     libdynproc \
     libeffects \
     libldnhncr \
+    libnbaio_mono \
     libreverbwrapper \
+    libtinycompress \
     libvisualizer
 
 # Boot Control

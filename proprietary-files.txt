@@ -136,6 +136,7 @@ vendor/lib/lib_iir.so
 vendor/lib/lib_speech_enh.so
 vendor/lib/libalsautils.so:vendor/lib/libalsautils-mtk.so
 vendor/lib/libaudiocompensationfilterc.so
+vendor/lib/libaudiocustparam_vendor.so
 vendor/lib/libaudioloudc.so
 vendor/lib/libaudiosmartpamtk.so
 vendor/lib/libaudiotoolkit_vendor.so
@@ -159,6 +160,7 @@ vendor/lib64/lib_iir.so
 vendor/lib64/lib_speech_enh.so
 vendor/lib64/libalsautils.so:vendor/lib64/libalsautils-mtk.so
 vendor/lib64/libaudiocompensationfilterc.so
+vendor/lib64/libaudiocustparam_vendor.so
 vendor/lib64/libaudioloudc.so
 vendor/lib64/libaudiosmartpamtk.so
 vendor/lib64/libaudiotoolkit_vendor.so
