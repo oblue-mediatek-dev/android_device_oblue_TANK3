@@ -26,6 +26,9 @@ source "${HELPER}"
 
 function blob_fixup() {
     case "${1}" in
+        vendor/bin/hw/vendor.mediatek.hardware.mtkpower@1.0-service)
+            "${PATCHELF}" --replace-needed android.hardware.power-V2-ndk_platform.so android.hardware.power-V2-ndk.so "${2}"
+            ;;
         vendor/lib/hw/audio.primary.mediatek.so|vendor/lib64/hw/audio.primary.mediatek.so)
             "${PATCHELF}" --replace-needed libalsautils.so libalsautils-mtk.so "${2}"
             ;;
