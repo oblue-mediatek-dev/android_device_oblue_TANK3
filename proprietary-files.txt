@@ -322,6 +322,13 @@ vendor/etc/init/fuelgauged_nvram_init.rc
 vendor/lib/libfgauge_gm30.so
 vendor/lib64/libfgauge_gm30.so
 
+# Gatekeeper
+vendor/app/t6/02662e8e-e126-11e5-b86d9a79f06e9478.ta
+vendor/app/t6/cfg.ini
+vendor/bin/teed
+vendor/lib64/hw/gatekeeper.trustkernel.so
+vendor/lib64/libteec.so
+
 # NVRAM
 vendor/bin/hw/vendor.mediatek.hardware.nvram@1.1-service
 vendor/bin/nvram_daemon

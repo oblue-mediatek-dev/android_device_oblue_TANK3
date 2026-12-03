@@ -16,6 +16,9 @@ vendor.audio.usb.iems.period_us=5000
 vendor.audio.powerhal.power.ul=true
 vendor.audio.powerhal.power.dl=true
 
+# Gatekeeper
+ro.hardware.gatekeeper=trustkernel
+
 # Display
 debug.mediatek.appgamepq_compress=1
 debug.mediatek.disp_decompress=1

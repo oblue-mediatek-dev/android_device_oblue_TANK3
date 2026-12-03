@@ -1,0 +1,49 @@
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+
+on post-fs
+    mkdir /mnt/vendor/persist/t6 0770 system system
+    restorecon /mnt/vendor/persist/t6
+    mkdir /mnt/vendor/protect_f/tee 0770 system system
+    restorecon /mnt/vendor/protect_f/tee
+    start teed
+
+on property:vendor.trustkernel.fs.state=prepare
+    mkdir /data/vendor/t6 0770 system system
+    mkdir /data/vendor/t6/fs 0770 system system
+    mkdir /data/vendor/t6/app 0770 system system
+    restorecon_recursive /data/vendor/t6
+    setprop vendor.trustkernel.fs.state ready
+
+on property:ro.crypto.state=unencrypted
+    setprop vendor.trustkernel.fs.mode 1
+    setprop vendor.trustkernel.fs.state prepare
+
+on property:vold.decrypt=trigger_restart_framework
+    setprop vendor.trustkernel.fs.mode 2
+    setprop vendor.trustkernel.fs.state prepare
+
+on property:ro.crypto.type=file && property:ro.crypto.state=encrypted
+    setprop vendor.trustkernel.fs.mode 3
+    setprop vendor.trustkernel.fs.state prepare
+
+on property:vendor.trustkernel.log.state=ready
+    restorecon /data/vendor/t6/tkcore.log
+    setprop vendor.trustkernel.log.state enable
+
+service teed /vendor/bin/teed \
+    --tzdev /dev/tkcore_admin \
+    --datapath /data/vendor/t6/fs \
+    --sptapath /data/vendor/t6/app \
+    --systapath /vendor/app/t6 \
+    --rpmbdev /dev/mmcblk0rpmb \
+    --rpmbdev /dev/rpmb0 \
+    --prot /mnt/vendor/persist/t6 \
+    --prot /mnt/vendor/protect_f/tee \
+    --logpath /data/vendor/t6/tkcore.log \
+    --proprefix vendor.trustkernel
+    capabilities SYS_RAWIO
+    user system
+    group system
+    class core
+    disabled

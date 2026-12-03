@@ -88,6 +88,14 @@ PRODUCT_PACKAGES += \
     android.hardware.fastboot@1.1-impl.custom \
     fastbootd
 
+# Gatekeeper
+PRODUCT_PACKAGES += \
+    android.hardware.gatekeeper@1.0-impl \
+    android.hardware.gatekeeper@1.0-service
+
+PRODUCT_COPY_FILES += \
+    device/oblue/TANK3/init/init.trustkernel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.trustkernel.rc
+
 # Health
 PRODUCT_PACKAGES += \
     android.hardware.health@2.1-impl \
