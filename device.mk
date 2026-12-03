@@ -72,7 +72,13 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.frameworks.sensorservice@1.0.vendor \
     android.hardware.graphics.allocator@4.0.vendor \
-    libdrm.vendor
+    libdrm.vendor \
+    libsensorndkbridge
+
+# Legacy HIDL libraries still linked by the proprietary audio and display HALs.
+PRODUCT_PACKAGES += \
+    libhidltransport.vendor \
+    libhwbinder.vendor
 
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
