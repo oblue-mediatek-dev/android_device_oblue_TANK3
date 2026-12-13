@@ -5,6 +5,9 @@
 
 DEVICE_PATH := device/oblue/TANK3
 
+# Platform
+TARGET_BOARD_PLATFORM := mt6895
+
 # Shipping API level
 BOARD_SHIPPING_API_LEVEL := 31
 PRODUCT_SHIPPING_API_LEVEL := 33
