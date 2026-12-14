@@ -64,6 +64,11 @@ PRODUCT_PACKAGES += \
     libvisualizeraidl \
     libvolumesw
 
+# The stock effect config points at MediaTek's private effect libraries, which
+# only ever shipped in system_ext. Point it at the AOSP implementations instead.
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/audio/audio_effects_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects_config.xml
+
 # Boot
 PRODUCT_PACKAGES += \
     android.hardware.boot-service.mediatek \
