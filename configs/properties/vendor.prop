@@ -144,3 +144,6 @@ ro.surface_flinger.game_default_frame_rate_override=60
 ro.surface_flinger.max_frame_buffer_acquired_buffers=6
 ro.surface_flinger.primary_display_orientation=ORIENTATION_0
 ro.surface_flinger.supports_background_blur=1
+
+# USB
+ro.vendor.usb.kpoc_adb=0

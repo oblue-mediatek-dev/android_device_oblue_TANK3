@@ -269,5 +269,16 @@ vendor/lib64/libnvram.so
 vendor/lib64/libnvram_sec.so
 vendor/lib64/vendor.mediatek.hardware.nvram-V1-ndk.so
 
+# USB
+vendor/bin/hw/android.hardware.usb-aidl-service.mediatek
+vendor/bin/hw/android.hardware.usb.gadget-aidl-service.mediatek
+vendor/etc/init/android.hardware.usb-aidl-service.mediatek.rc
+vendor/etc/init/android.hardware.usb.gadget-aidl-service.mediatek.rc
+vendor/etc/vintf/manifest/android.hardware.usb-aidl-service.mediatek.xml
+vendor/etc/vintf/manifest/android.hardware.usb.gadget-aidl-service.mediatek.xml
+vendor/lib64/android.frameworks.stats-V1-ndk.so
+vendor/lib64/android.hardware.usb-V3-ndk.so
+vendor/lib64/android.hardware.usb.gadget-V1-ndk.so
+
 # Modules
 vendor/etc/init.insmod.mt6895.cfg
