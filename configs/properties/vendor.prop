@@ -147,3 +147,6 @@ ro.surface_flinger.supports_background_blur=1
 
 # USB
 ro.vendor.usb.kpoc_adb=0
+
+# TEE
+ro.vendor.mtk_trustkernel_tee_support=1
