@@ -597,5 +597,36 @@ vendor/lib64/hw/audio.primary.mt6895.so;SYMLINK=vendor/lib64/hw/audio.primary.me
 vendor/lib64/hw/audio.r_submix.mt6895.so;SYMLINK=vendor/lib64/hw/audio.r_submix.mediatek.so
 vendor/lib64/libmtk_drvb.so;SYMLINK=vendor/lib64/mt6895/libmtk_drvb.so
 
+# Power
+vendor/bin/hw/vendor.mediatek.hardware.mtkpower-service.mediatek
+vendor/bin/hw/vendor.mediatek.hardware.mtkpower_applist-service.mediatek
+vendor/etc/init/mtkpower_applist-mtk-default.rc
+vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc
+vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc
+vendor/etc/power_app_cfg.xml
+vendor/etc/powercontable.xml
+vendor/etc/powerscntbl.xml
+vendor/etc/vintf/manifest/mtkpower_applist-mtk-default.xml
+vendor/etc/vintf/manifest/power-mediatek.xml
+vendor/lib64/android.hardware.health-V1-ndk.so
+vendor/lib64/android.hardware.power-V6-ndk.so
+vendor/lib64/android.hardware.power-service-mediatek.so
+vendor/lib64/hw/vendor.mediatek.hardware.mtkpower-aidl-impl.so
+vendor/lib64/libexpat.so
+vendor/lib64/libmtkperf_client_vendor.so
+vendor/lib64/libperfctl_vendor.so
+vendor/lib64/libpower_timer.so
+vendor/lib64/libpowerhal.so
+vendor/lib64/libpowerhalwrap_vendor.so
+vendor/lib64/vendor.mediatek.framework.mtksf_ext-V7-ndk.so
+vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk.so
+vendor/lib64/vendor.mediatek.hardware.mtkpower-V3-ndk.so
+vendor/lib64/vendor.mediatek.hardware.mtkpower@1.0.so
+vendor/lib64/vendor.mediatek.hardware.mtkpower@1.1.so
+vendor/lib64/vendor.mediatek.hardware.mtkpower@1.2.so
+vendor/lib64/vendor.mediatek.hardware.mtkpower_applist-V3-ndk.so
+vendor/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so
+vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
+
 # Modules
 vendor/etc/init.insmod.mt6895.cfg
