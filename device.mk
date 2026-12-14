@@ -50,5 +50,9 @@ PRODUCT_SHIPPING_API_LEVEL := 33
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
 
+# Verified Boot
+PRODUCT_PACKAGES += \
+    android.software.verified_boot.prebuilt.xml
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/oblue/TANK3/TANK3-vendor.mk)
