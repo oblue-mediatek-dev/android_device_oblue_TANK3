@@ -59,6 +59,11 @@ PRODUCT_PACKAGES += \
 # Platform
 TARGET_BOARD_PLATFORM := mt6895
 
+# Ramdisk
+PRODUCT_PACKAGES += \
+    fstab.mt6895 \
+    fstab.mt6895.vendor_ramdisk
+
 # Recovery
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init/init.recovery.mt6895.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.mt6895.rc
