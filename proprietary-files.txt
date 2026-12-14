@@ -628,5 +628,13 @@ vendor/lib64/vendor.mediatek.hardware.mtkpower_applist-V3-ndk.so
 vendor/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 
+# Touch
+vendor/etc/permissions/android.hardware.faketouch.prebuilt.xml
+vendor/etc/permissions/android.hardware.touchscreen.multitouch.distinct.prebuilt.xml
+vendor/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.prebuilt.xml
+vendor/etc/permissions/android.hardware.touchscreen.multitouch.prebuilt.xml
+vendor/etc/permissions/android.hardware.touchscreen.prebuilt.xml
+vendor/etc/permissions/android.hardware.touchscreen.xml
+
 # Modules
 vendor/etc/init.insmod.mt6895.cfg
