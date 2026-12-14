@@ -62,7 +62,8 @@ TARGET_BOARD_PLATFORM := mt6895
 # Ramdisk
 PRODUCT_PACKAGES += \
     fstab.mt6895 \
-    fstab.mt6895.vendor_ramdisk
+    fstab.mt6895.vendor_ramdisk \
+    ueventd.mt6895.rc
 
 # Recovery
 PRODUCT_COPY_FILES += \
