@@ -5,6 +5,9 @@
 
 DEVICE_PATH := device/oblue/TANK3
 
+# Inherit generic_ramdisk product configuration
+$(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
+
 # Platform
 TARGET_BOARD_PLATFORM := mt6895
 
