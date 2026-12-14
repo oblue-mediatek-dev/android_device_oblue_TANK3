@@ -536,7 +536,7 @@ vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so
 vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so
 vendor/lib64/libalsautils.so
 vendor/lib64/libalsautilsv2.so
-vendor/lib64/libaudio_aidl_conversion_common_ndk.so
+vendor/lib64/libaudio_aidl_conversion_common_ndk.so:vendor/lib64/libaudio_aidl_conversion_common_ndk_prebuilt.so;DISABLE_DEPS;FIX_SONAME
 vendor/lib64/libaudio_param_parser-vnd.so
 vendor/lib64/libaudioaidlcommon.so
 vendor/lib64/libaudiocompensationfilter_vendor.so
