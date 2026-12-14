@@ -325,5 +325,8 @@ vendor/lib64/libkphproxy.so
 vendor/lib64/libpl.so
 vendor/lib64/libteec.so
 
+# Keymint
+vendor/etc/permissions/android.hardware.hardware_keystore.xml
+
 # Modules
 vendor/etc/init.insmod.mt6895.cfg
