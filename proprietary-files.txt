@@ -239,5 +239,9 @@ vendor/lib64/vendor.mediatek.hardware.graphics-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.mmlpq-V5-ndk.so
 vendor/lib64/vendor.mediatek.hardware.mms-V1-ndk.so
 
+# MMS
+vendor/bin/hw/vendor.mediatek.hardware.mms-service
+vendor/etc/init/vendor.mediatek.hardware.mms-service.rc
+
 # Modules
 vendor/etc/init.insmod.mt6895.cfg
