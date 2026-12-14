@@ -10,6 +10,24 @@ vendor.audio.powerhal.power.ul=true
 vendor.audio.usb.iems.period_us=5000
 vendor.audio.usb.super_hifi=true
 
+# Connectivity
+persist.vendor.connsys.chipid=-1
+persist.vendor.connsys.coredump.path.bt=/data/vendor/connsyslog/bt/
+persist.vendor.connsys.coredump.path.wifi=/data/vendor/connsyslog/wifi/
+persist.vendor.connsys.dynamic.dump=0
+persist.vendor.connsys.fm_chipid=connac2x
+persist.vendor.connsys.patch.version=-1
+ro.vendor.bt.connac3=no
+ro.vendor.bt.platform=6895
+ro.vendor.connsys.dedicated.log=1
+ro.vendor.connsys.dedicated.log.port=bt,wifi,ics,btmcu,wifimcu
+ro.vendor.fm.platform=connac2x
+ro.vendor.gps.chrdev=gps_drv_dl_v050
+ro.vendor.wlan.chrdev=wmt_chrdev_wifi_connac2
+ro.vendor.wlan.gen=gen4m_6895
+ro.vendor.wlan.standalone.log=y
+vendor.connsys.driver.ready=no
+
 # Crypto
 ro.crypto.volume.filenames_mode=aes-256-cts
 
