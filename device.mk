@@ -139,5 +139,14 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_PACKAGES += \
     android.software.verified_boot.prebuilt.xml
 
+# Wi-Fi
+$(call soong_config_set_bool,mediatek_wifi_hal,use_pre_baklava_qpr0_struct,true)
+
+PRODUCT_PACKAGES += \
+    android.hardware.wifi-service \
+    hostapd \
+    libwifi-hal-wrapper \
+    wpa_supplicant
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/oblue/TANK3/TANK3-vendor.mk)

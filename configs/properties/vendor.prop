@@ -28,6 +28,10 @@ ro.vendor.wlan.gen=gen4m_6895
 ro.vendor.wlan.standalone.log=y
 vendor.connsys.driver.ready=no
 
+# Wi-Fi
+ro.vendor.wifi.sap.concurrent.iface=ap1
+ro.vendor.wifi.sap.interface=ap0
+
 # Crypto
 ro.crypto.volume.filenames_mode=aes-256-cts
 
