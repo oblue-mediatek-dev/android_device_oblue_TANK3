@@ -11,6 +11,7 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/oblue/TANK3',
+    'hardware/mediatek',
 ]
 
 module = ExtractUtilsModule(
