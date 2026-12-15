@@ -174,6 +174,9 @@ vendor.mtk.vdec.waitkeyframeforplay=11
 # Power
 persist.system.powerhal.applist_enable=1
 
+# Thermal
+ro.vendor.mtk_thermal_2_0=1
+
 # Radio
 ro.vendor.mtk_eccci_c2k=1
 persist.radio.multisim.config=dsds
