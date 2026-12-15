@@ -125,6 +125,10 @@
         <fqname>ISecureElement/SIM2</fqname>
     </hal>
     <hal format="aidl">
+        <name>android.hardware.tetheroffload</name>
+        <fqname>IOffload/default</fqname>
+    </hal>
+    <hal format="aidl">
         <name>vendor.mediatek.hardware.mtkradioex.data</name>
         <version>3</version>
         <fqname>IMtkRadioExData/slot1</fqname>

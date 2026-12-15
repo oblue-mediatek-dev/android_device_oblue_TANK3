@@ -1,0 +1,13 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# The stock firmware ships the daemon and the sepolicy for it but no init file,
+# so nothing ever starts it. /dev/mddp is created by ueventd as 0660 system:system
+# and the vendor policy only lets hal_tetheroffload_default open it, hence
+# system:system. There is no capability rule for that domain, so no setcap.
+service vendor.tetheroffload-default /vendor/bin/hw/tetheroffloadservice
+    class hal
+    user system
+    group system

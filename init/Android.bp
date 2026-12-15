@@ -4,6 +4,13 @@
 //
 
 prebuilt_etc {
+    name: "android.hardware.tetheroffload-service.rc",
+    src: "android.hardware.tetheroffload-service.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "fstab.mt6895",
     src: "fstab.mt6895",
     vendor: true,

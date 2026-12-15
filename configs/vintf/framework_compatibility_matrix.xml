@@ -15,4 +15,16 @@
             <instance>default</instance>
         </interface>
     </hal>
+    <!-- The platform matrix only learns about the AIDL tethering offload HAL at
+         level 8, and the device manifest is target-level 6, so declare it here.
+         Optional: without the daemon running Tethering quietly falls back to
+         software offload. -->
+    <hal format="aidl" optional="true">
+        <name>android.hardware.tetheroffload</name>
+        <version>1</version>
+        <interface>
+            <name>IOffload</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
 </compatibility-matrix>

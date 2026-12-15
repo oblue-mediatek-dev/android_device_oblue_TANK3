@@ -147,6 +147,7 @@ PRODUCT_COPY_FILES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
+    android.hardware.tetheroffload-service.rc \
     init.agui.rc \
     init.cgroup.rc \
     init.connectivity.common.rc \

@@ -904,5 +904,9 @@ vendor/etc/permissions/android.hardware.sensor.stepdetector.prebuilt.xml
 # Sensors firmware
 vendor/firmware/remoteproc_scp
 
+# Tether Offload
+vendor/bin/hw/tetheroffloadservice
+vendor/lib64/android.hardware.tetheroffload-V1-ndk.so
+
 # Modules
 vendor/etc/init.insmod.mt6895.cfg
