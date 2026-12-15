@@ -151,6 +151,7 @@ $(call inherit-product-if-exists, hardware/mediatek/overlay/mssi.mk)
 
 # Ramdisk
 PRODUCT_PACKAGES += \
+    fstab.enableswap \
     fstab.mt6895 \
     fstab.mt6895.vendor_ramdisk \
     ueventd.mt6895.rc

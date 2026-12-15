@@ -193,6 +193,10 @@ vendor.mtk.vdec.waitkeyframeforplay=11
 
 # Power
 persist.system.powerhal.applist_enable=1
+# The stock build.prop tunes the PSI lmk for a device that has swap; these two
+# are the swap-specific ones and only mean anything once zram is on.
+ro.lmk.swap_free_low_percentage=40
+ro.lmk.swap_util_max=90
 
 # Thermal
 ro.vendor.mtk_thermal_2_0=1
