@@ -67,6 +67,8 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_MKBOOTIMG_INIT_ARGS += --header_version $(BOARD_INIT_BOOT_HEADER_VERSION)
 
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2 bootconfig
+# The device tree bootargs pass console=tty0, so /dev/console is always openable
+BOARD_KERNEL_CMDLINE += androidboot.serialconsole=0
 
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := G91BoardV1
