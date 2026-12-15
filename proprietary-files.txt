@@ -38,7 +38,9 @@ vendor/lib/libDefaultFpsActor.so
 vendor/lib/libFrameRecord.so
 vendor/lib/libNoFpsActor.so
 vendor/lib/libaal_cust.so
+vendor/lib/libaal_key.so
 vendor/lib/libaal_sec.so
+vendor/lib/libappgamepq.so
 vendor/lib/libcomposer_ext.so
 vendor/lib/libged.so
 vendor/lib/libgpu_aux.so
@@ -91,7 +93,9 @@ vendor/lib64/libDefaultFpsActor.so
 vendor/lib64/libFrameRecord.so
 vendor/lib64/libNoFpsActor.so
 vendor/lib64/libaal_cust.so
+vendor/lib64/libaal_key.so
 vendor/lib64/libaal_sec.so
+vendor/lib64/libappgamepq.so
 vendor/lib64/libcomposer_ext.so
 vendor/lib64/libged.so
 vendor/lib64/libgpu_aux.so
@@ -280,6 +284,7 @@ vendor/etc/init/android.hardware.media.c2-mediatek-64b.rc
 vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy
 vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy
 vendor/etc/vintf/manifest/manifest_media_c2_default.xml
+vendor/lib64/libOpenCL.so
 vendor/lib64/libcamalgo.hdr2sdr.so
 vendor/lib64/libcodec2_fsr.so
 vendor/lib64/libcodec2_mtk_c2store.so
@@ -295,6 +300,7 @@ vendor/lib64/libcodec2_vpp_qt_plugin.so
 vendor/lib64/libcodec2_vpp_roi_plugin.so
 vendor/lib64/libcodec2_vpp_rs_plugin.so
 vendor/lib64/libformatter.so
+vendor/lib64/libmvpu_wrapper.so
 vendor/lib64/libswtcc.so
 vendor/lib64/vpp_hdrmeta_handler_plugin.so
 
@@ -417,6 +423,7 @@ vendor/etc/bluetooth_a2dp_offload_ums_offload_audio_policy_configuration.xml
 vendor/etc/bluetooth_audio_policy_configuration.xml
 vendor/etc/bluetooth_offload_audio_policy_configuration.xml
 vendor/etc/bluetooth_ums_offload_audio_policy_configuration.xml
+vendor/etc/le_audio_codec_capabilities.xml
 vendor/etc/default_volume_tables.xml
 vendor/etc/r_submix_audio_policy_configuration.xml
 vendor/etc/usb_audio_accessory_only_policy_configuration.xml
@@ -743,6 +750,7 @@ vendor/bin/mnld
 vendor/bin/mtk_agpsd
 vendor/bin/mtk_lbs_service
 vendor/etc/MNL_Config.xml
+vendor/etc/mpe.conf
 vendor/etc/gnss/agps_profiles_conf2.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_Mexico.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml
