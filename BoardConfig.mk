@@ -68,14 +68,15 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_MKBOOTIMG_INIT_ARGS += --header_version $(BOARD_INIT_BOOT_HEADER_VERSION)
 
 # Kernel
-# The kernel is a prebuilt package, so stop the lineage kernel build task while
-# keeping the image that package provides
-TARGET_NO_KERNEL_OVERRIDE := true
-
-# The boot image takes the kernel from $(PRODUCT_OUT)/kernel
-LOCAL_KERNEL := $(KERNEL_PATH)/Image.gz
-PRODUCT_COPY_FILES += \
-    $(LOCAL_KERNEL):kernel
+# The kernel is a prebuilt package, and it is handed to the build as a Soong
+# module (device/oblue/TANK3-kernels/Android.bp) instead of a PRODUCT_COPY_FILES
+# entry. fsgen resolves a path property against its own module directory,
+# build/soong/fsgen, so the copy source "device/oblue/TANK3-kernels/Image.gz" was
+# looked up as "build/soong/fsgen/device/oblue/TANK3-kernels/Image.gz" and soong
+# stopped with "module source path ... does not exist". The module installs the
+# same file to $(PRODUCT_OUT)/kernel, which is where the boot image takes it from.
+BOARD_USES_SOONG_KERNEL := true
+SOONG_KERNEL_MODULE := //device/oblue/TANK3-kernels:kernel
 
 # DTBO and DTB
 BOARD_PREBUILT_DTBOIMAGE := $(KERNEL_PATH)/dtbo.img

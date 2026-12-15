@@ -14,6 +14,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 # Setup dalvik vm configs
 $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 
+# Kernel
+# device/oblue/TANK3-kernels/Android.bp declares the prebuilt Image.gz as the
+# uwu_kernel module "kernel". Installing it is what puts $(PRODUCT_OUT)/kernel in
+# place for boot.img and vendor_boot.img.
+PRODUCT_PACKAGES += \
+    kernel
+
 # A/B
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)
 
