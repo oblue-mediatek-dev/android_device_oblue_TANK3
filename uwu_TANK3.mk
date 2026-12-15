@@ -11,17 +11,20 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/oblue/TANK3/device.mk)
 
 # Inherit some common lineageOS stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+UWU_DEVICE_TYPE := phone
+UWU_SUPPORTS_TELEPHONY := true
+UWU_MAINTAINER := 莫名其妙2333
+$(call inherit-product, vendor/uwu/config/common.mk)
 
 PRODUCT_DEVICE := TANK3
-PRODUCT_NAME := lineage_TANK3
+PRODUCT_NAME := uwu_TANK3
 PRODUCT_BRAND := 8849
 PRODUCT_MODEL := TANK 3
 PRODUCT_MANUFACTURER := OBLUE
 
 PRODUCT_GMS_CLIENTID_BASE := android-agold
 
-# Stock names itself TANK3 on every partition, not lineage_TANK3, and the vendor
+# Stock names itself TANK3 on every partition, not uwu_TANK3, and the vendor
 # side reads that back through ro.product.<part>.name. sysprop.mk fills the field
 # from ${DeviceProduct:-$(TARGET_PRODUCT)}, which is where PRODUCT_NAME lands.
 PRODUCT_BUILD_PROP_OVERRIDES += \
