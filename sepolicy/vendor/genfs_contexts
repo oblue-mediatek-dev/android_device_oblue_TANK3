@@ -1,3 +1,20 @@
+# Battery info.
+#
+# The platform lets the health HAL read and search sysfs_batteryinfo, but
+# nothing labels the power_supply directories, so they fall back to plain
+# sysfs. Stock TANK3 labels them in vendor/etc/selinux/vendor_sepolicy.cil;
+# the four paths below are the ones that belong to this board.
+#
+# The charging stack is the MT6375 on i2c5 plus the mediatek,charger
+# framework device: the board device tree has i2c@11280000 (aliased i2c5)
+# with mt6375@34, status "okay", exposing chg and mtk_gauge children, and a
+# root charger node. The gauge directory is labelled with both spellings
+# because the driver has shipped under both names.
+genfscon sysfs /devices/platform/charger/power_supply u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-5/5-0034/11280000.i2c:mt6375@34:chg/power_supply/ u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-5/5-0034/11280000.i2c:mt6375@34:mtk-gauge/power_supply/ u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-5/5-0034/11280000.i2c:mt6375@34:mtk_gauge/power_supply/ u:object_r:sysfs_batteryinfo:s0
+
 # Wakeup nodes.
 #
 # The stock vendor policy labels every node that sits under a wakeup directory
