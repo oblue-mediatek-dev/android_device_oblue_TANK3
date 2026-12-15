@@ -31,4 +31,49 @@
          which is how the device shipped. -->
     <bool name="config_supportsMicToggle">true</bool>
     <bool name="config_supportsCamToggle">false</bool>
+    <!-- Ambient light levels in lux and the matching panel values out of 255.
+         The framework ships both arrays empty, so adaptive brightness has no
+         mapping at all without them. Taken verbatim from the stock overlay
+         (com.mediatek.FrameworkResOverlayExt): levels are log spaced from
+         140 to 19999 lux, values run from 8 to 255. -->
+    <integer-array name="config_autoBrightnessLevels">
+        <item>140</item>
+        <item>190</item>
+        <item>260</item>
+        <item>354</item>
+        <item>484</item>
+        <item>659</item>
+        <item>899</item>
+        <item>1227</item>
+        <item>1673</item>
+        <item>2281</item>
+        <item>3111</item>
+        <item>4242</item>
+        <item>5785</item>
+        <item>7888</item>
+        <item>10756</item>
+        <item>14667</item>
+        <item>19999</item>
+    </integer-array>
+
+    <integer-array name="config_autoBrightnessLcdBacklightValues">
+        <item>8</item>
+        <item>64</item>
+        <item>98</item>
+        <item>104</item>
+        <item>110</item>
+        <item>116</item>
+        <item>122</item>
+        <item>128</item>
+        <item>134</item>
+        <item>182</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+        <item>255</item>
+    </integer-array>
 </resources>
