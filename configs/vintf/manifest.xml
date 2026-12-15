@@ -43,6 +43,10 @@
         <fqname>IPictureQuality_AIDL/default</fqname>
     </hal>
     <hal format="aidl">
+        <name>vendor.mediatek.hardware.videotelephony</name>
+        <fqname>IVideoTelephony/default</fqname>
+    </hal>
+    <hal format="aidl">
         <name>android.hardware.soundtrigger3</name>
         <version>3</version>
         <fqname>ISoundTriggerHw/default</fqname>
