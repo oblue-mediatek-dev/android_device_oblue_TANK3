@@ -247,6 +247,12 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_PACKAGES += \
     android.software.verified_boot.prebuilt.xml
 
+# USB
+# The gadget rc comes from hardware/mediatek now, and that copy runs the gadget
+# in configfs mode 2, where this service composes the functions.
+PRODUCT_PACKAGES += \
+    android.hardware.usb.gadget-service.mediatek
+
 # Vibrator
 # The regulator-vibrator driver here only exposes state, duration and activate;
 # there is no vmax or vmax_max node. VIBRATOR_SUPPORTS_EFFECTS makes the HAL look

@@ -305,6 +305,9 @@ ro.surface_flinger.protected_contents=true
 ro.surface_flinger.supports_background_blur=1
 
 # USB
+vendor.usb.controller=11201000.usb0
+vendor.usb.pid=0x201C
+vendor.usb.vid=0x0E8D
 ro.vendor.usb.kpoc_adb=0
 
 # TEE
