@@ -31,6 +31,12 @@
          which is how the device shipped. -->
     <bool name="config_supportsMicToggle">true</bool>
     <bool name="config_supportsCamToggle">false</bool>
+
+    <!-- The framework leaves adaptive brightness off by default, which would
+         make the curve below dead weight. The stock overlay turns the software
+         implementation on; the hardware variant stays unset, as it is there. -->
+    <bool name="config_automatic_brightness_available">true</bool>
+
     <!-- Ambient light levels in lux and the matching panel values out of 255.
          The framework ships both arrays empty, so adaptive brightness has no
          mapping at all without them. Taken verbatim from the stock overlay
