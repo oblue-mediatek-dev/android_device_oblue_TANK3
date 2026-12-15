@@ -46,6 +46,7 @@ vendor/etc/init/camerahalserver.rc
 vendor/etc/vintf/manifest/manifest_cameraprovider.xml
 vendor/etc/vintf/manifest/manifest_isphal.xml
 vendor/firmware/lib3a.ccu
+vendor/lib64/7816-3-T1.so
 vendor/lib64/android.frameworks.cameraservice.common-V1-ndk.so
 vendor/lib64/android.frameworks.cameraservice.device-V3-ndk.so
 vendor/lib64/android.frameworks.cameraservice.service-V3-ndk.so
