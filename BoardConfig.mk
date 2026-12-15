@@ -81,6 +81,48 @@ PRODUCT_COPY_FILES += \
 BOARD_PREBUILT_DTBOIMAGE := $(KERNEL_PATH)/dtbo.img
 BOARD_PREBUILT_DTBIMAGE_DIR := $(KERNEL_PATH)/dtbs
 
+# Kernel modules
+# The three load lists line up with the stock partitions one for one: 90 entries
+# against the 90 modules in system_dlkm, 191 against the 191 lines of the stock
+# vendor_dlkm modules.load, 205 in the vendor_boot ramdisk with a 204 entry
+# recovery variant.
+BOARD_KERNEL_MODULE_DIR := $(KERNEL_PATH)/modules
+
+BOARD_SYSTEM_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/system_dlkm.modules.load))
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/vendor_dlkm.modules.load))
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/vendor_ramdisk.modules.load))
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/vendor_ramdisk.modules.load.recovery))
+
+ALL_VENDOR_RAMDISK_MODULES := $(sort $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD) $(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD))
+BOARD_SYSTEM_KERNEL_MODULES := $(addprefix $(BOARD_KERNEL_MODULE_DIR)/,$(BOARD_SYSTEM_KERNEL_MODULES_LOAD))
+BOARD_VENDOR_KERNEL_MODULES := $(addprefix $(BOARD_KERNEL_MODULE_DIR)/,$(BOARD_VENDOR_KERNEL_MODULES_LOAD))
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(addprefix $(BOARD_KERNEL_MODULE_DIR)/,$(ALL_VENDOR_RAMDISK_MODULES))
+
+# The 18 modules that modules.load never names. Stock ships them in vendor_dlkm
+# without loading them at boot (209 .ko there against 191 lines in modules.load),
+# and without listing them here they never reach the image: the two touch
+# panels, the GPS and Bluetooth drivers, the ten met_* EMI instrumentation
+# modules, ts_scp_common and tui-common.
+BOARD_VENDOR_KERNEL_MODULES += \
+    $(BOARD_KERNEL_MODULE_DIR)/bt_drv_6895.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/gps_drv_dl_v050.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/gps_pwr.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/gps_scp.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/gt9886.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/gt9896s.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met_backlight_api.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met_emi_api.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met_gpu_adv_api.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met_gpu_api.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met_ipi_api.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met_mcupm_api.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met_scmi_api.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met_sspm_api.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/met_vcore_api.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/ts_scp_common.ko \
+    $(BOARD_KERNEL_MODULE_DIR)/tui-common.ko
+
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2 bootconfig
 # The device tree bootargs pass console=tty0, so /dev/console is always openable
 BOARD_KERNEL_CMDLINE += androidboot.serialconsole=0
