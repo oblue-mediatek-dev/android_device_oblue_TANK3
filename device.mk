@@ -210,6 +210,17 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_PACKAGES += \
     android.software.verified_boot.prebuilt.xml
 
+# Vibrator
+# The regulator-vibrator driver here only exposes state, duration and activate;
+# there is no vmax or vmax_max node. VIBRATOR_SUPPORTS_EFFECTS makes the HAL look
+# for those two in its constructor and, when they are missing, it never sets
+# mVibratorStrengthSupported, so getCapabilities() can advertise
+# CAP_AMPLITUDE_CONTROL at random and setAmplitude() then writes an indeterminate
+# intensity to a path that does not exist, which fails the vibration that asked
+# for it. Leave the flag off.
+PRODUCT_PACKAGES += \
+    android.hardware.vibrator-service.mediatek
+
 # VNDK
 PRODUCT_PACKAGES += \
     vndservicemanager
