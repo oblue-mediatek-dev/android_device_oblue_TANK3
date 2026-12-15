@@ -21,6 +21,10 @@ PRODUCT_MANUFACTURER := OBLUE
 
 PRODUCT_GMS_CLIENTID_BASE := android-agold
 
+# Stock names itself TANK3 on every partition, not lineage_TANK3, and the vendor
+# side reads that back through ro.product.<part>.name. sysprop.mk fills the field
+# from ${DeviceProduct:-$(TARGET_PRODUCT)}, which is where PRODUCT_NAME lands.
 PRODUCT_BUILD_PROP_OVERRIDES += \
+    DeviceProduct=TANK3 \
     BuildDesc="TANK3-user 16 BP2A.250605.031.A3 V01.00.02 release-keys" \
     BuildFingerprint=8849/TANK3/TANK3:16/BP2A.250605.031.A3/V01.00.02:user/release-keys
