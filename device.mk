@@ -42,6 +42,17 @@ PRODUCT_PACKAGES += \
     create_pl_dev \
     create_pl_dev.recovery
 
+# AEE
+# MediaTek AEE is dead weight here: none of its daemons are shipped, so the dump
+# path libaedv drives cannot exist and nothing ever creates /data/vendor/aee_exp.
+# hardware/mediatek provides no-op stubs covering every symbol the shipped
+# consumers resolve. A single cc_library_shared gives both ABIs (MultilibBoth is
+# the Soong default and TARGET_2ND_ARCH is arm), which the 32-bit
+# hwcomposer.mtk_common and libdpframework blobs still need.
+PRODUCT_PACKAGES += \
+    libaedv \
+    libladder
+
 # Audio
 PRODUCT_PACKAGES += \
     libaecsw \

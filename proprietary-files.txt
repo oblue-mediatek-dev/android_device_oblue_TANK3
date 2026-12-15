@@ -154,7 +154,6 @@ vendor/lib/android.hidl.memory.token@1.0.so
 vendor/lib/android.hidl.memory@1.0.so
 vendor/lib/android.system.suspend-V1-ndk.so
 vendor/lib/libaconfig_storage_read_api_cc.so
-vendor/lib/libaedv.so
 vendor/lib/libaiselector.so
 vendor/lib/libbase.so
 vendor/lib/libbinder.so
@@ -169,7 +168,6 @@ vendor/lib/libhidlbase.so
 vendor/lib/libhidlmemory.so
 vendor/lib/libhwbinder.so
 vendor/lib/libion.so
-vendor/lib/libladder.so
 vendor/lib/liblzma.so
 vendor/lib/libmtk_mali_user.so
 vendor/lib/libprocessgroup.so
@@ -206,7 +204,6 @@ vendor/lib64/android.hidl.memory.token@1.0.so
 vendor/lib64/android.hidl.memory@1.0.so
 vendor/lib64/android.system.suspend-V1-ndk.so
 vendor/lib64/libaconfig_storage_read_api_cc.so
-vendor/lib64/libaedv.so
 vendor/lib64/libaiselector.so
 vendor/lib64/libbase.so
 vendor/lib64/libbinder.so
@@ -221,7 +218,6 @@ vendor/lib64/libhidlbase.so
 vendor/lib64/libhidlmemory.so
 vendor/lib64/libhwbinder.so
 vendor/lib64/libion.so
-vendor/lib64/libladder.so
 vendor/lib64/liblzma.so
 vendor/lib64/libmtk_mali_user.so
 vendor/lib64/libneuron_runtime.5.so
