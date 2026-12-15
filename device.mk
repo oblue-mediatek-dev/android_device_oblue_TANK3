@@ -255,7 +255,8 @@ PRODUCT_PACKAGES += \
     hostapd \
     libwifi-hal-wrapper \
     wlan_assistant \
-    wpa_supplicant
+    wpa_supplicant \
+    wpa_supplicant.conf
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/oblue/TANK3/TANK3-vendor.mk)
