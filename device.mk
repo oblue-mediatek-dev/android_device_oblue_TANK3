@@ -100,6 +100,16 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     chipinfo
 
+# Display
+# The stock vendor/build.prop carries ro.sf.lcd_density=480 on line 197 and
+# nothing in this tree set it, so the property was missing from the build and
+# the framework had to fall back to its own default. The panel is 1080x2460 at
+# 6.79", which works out to 396 dpi, but the ODM validated the whole UI stack
+# against 480 and every vendor overlay is authored for it, so the stock value is
+# the one to ship.
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.sf.lcd_density=480
+
 # DRM
 PRODUCT_PACKAGES += \
     android.hardware.drm-service-lazy.clearkey

@@ -89,6 +89,13 @@ BOARD_KERNEL_CMDLINE += androidboot.serialconsole=0
 TARGET_BOOTLOADER_BOARD_NAME := G91BoardV1
 TARGET_NO_BOOTLOADER := true
 
+# Display
+# The stock vendor/build.prop pins ro.sf.lcd_density to 480. Mirror it here as
+# well so recovery renders at the same scale: build/make/core/Makefile:2486
+# derives recovery_density from TARGET_SCREEN_DENSITY, and with the variable
+# unset it falls back to mdpi.
+TARGET_SCREEN_DENSITY := 480
+
 # HIDL
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/vintf/manifest.xml
 
