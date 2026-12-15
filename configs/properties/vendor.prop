@@ -287,3 +287,6 @@ ro.vendor.usb.kpoc_adb=0
 
 # TEE
 ro.vendor.mtk_trustkernel_tee_support=1
+
+# Zygote
+zygote.critical_window.minute=10
