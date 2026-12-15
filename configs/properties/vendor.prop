@@ -49,7 +49,6 @@ ro.vendor.composer_version=3.4
 ro.vendor.mtk_aal_support=1
 ro.vendor.mtk_backlight_hwc_support=0
 ro.vendor.mtk_ovl_bringup=0
-ro.vendor.mtk_sec_video_path_support=0
 
 # Display (Mali EGL)
 ro.vendor.arm.egl.configs.nv12.hal_format=0x200
@@ -160,6 +159,17 @@ ro.vendor.pq.mtk_smart_true_tone_support=0
 ro.vendor.pq.mtk_ultra_dimming_support=0
 ro.vendor.pq.mtk_ultra_resolution_support=0
 ro.vendor.pq.mtk_video_transition=0
+
+# Media
+debug.stagefright.c2inputsurface=-1
+media.c2.dmabuf.padding=3072
+media.c2.hal.selection=aidl
+ro.vendor.jpeg_decode_sw_opt=2
+ro.vendor.mtk.c2.vdec.fmt.support.level=3
+ro.vendor.mtk.sec_video_path_support=0
+vendor.media.heif.highThreshold=20
+vendor.mtk.vdec.decode.error.handle.mode=3
+vendor.mtk.vdec.waitkeyframeforplay=11
 
 # Power
 persist.system.powerhal.applist_enable=1
