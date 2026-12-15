@@ -708,5 +708,11 @@ vendor/etc/permissions/android.hardware.touchscreen.multitouch.prebuilt.xml
 vendor/etc/permissions/android.hardware.touchscreen.prebuilt.xml
 vendor/etc/permissions/android.hardware.touchscreen.xml
 
+# Vibrator
+vendor/bin/hw/android.hardware.vibrator-service.mediatek
+vendor/etc/init/vibrator-mtk-default.rc
+vendor/etc/vibrator-config
+vendor/etc/vintf/manifest/vibrator-mtk-default.xml
+
 # Modules
 vendor/etc/init.insmod.mt6895.cfg
