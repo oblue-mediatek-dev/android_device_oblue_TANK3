@@ -226,3 +226,6 @@
 
 #dynamic sensor
 /dev/hidraw*   0660 system system
+
+# Fingerprint
+/dev/madev0               0664   system     system
