@@ -104,8 +104,6 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.device_id_attestation.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.device_id_attestation.xml
 
 # Overlay
-$(call inherit-product-if-exists, hardware/mediatek/overlay/mssi.mk)
-
 PRODUCT_PACKAGES += \
     FrameworksResOverlay
 
@@ -129,6 +127,13 @@ ENABLE_VENDOR_RIL_SERVICE := true
 # boot classpath. Nothing to inherit on lineage-23.0 and lineage-23.1, where the
 # class is still part of telephony-common.
 $(call inherit-product-if-exists, hardware/lineage/compat/frameworks/compat.mk)
+
+# MediaTek overlays
+# mssi.mk gates MssiCarrierConfigOverlay, the telephony overlays and the 5G one
+# on ENABLE_VENDOR_RIL_SERVICE, and the Wi-Fi ones on TARGET_BOARD_PLATFORM.
+# Inherit it only after both are known, otherwise the empty values read as "not
+# in the exclusion list" and it picks the wrong set.
+$(call inherit-product-if-exists, hardware/mediatek/overlay/mssi.mk)
 
 # Ramdisk
 PRODUCT_PACKAGES += \
