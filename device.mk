@@ -93,6 +93,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.fingerprint.prebuilt.xml
 
+# GNSS
+PRODUCT_PACKAGES += \
+    android.hardware.location.gps.prebuilt.xml
+
 # Health
 PRODUCT_PACKAGES += \
     android.hardware.health-service.mediatek \
