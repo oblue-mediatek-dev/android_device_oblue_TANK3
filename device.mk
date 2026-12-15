@@ -119,6 +119,13 @@ TARGET_BOARD_PLATFORM := mt6895
 # Radio
 ENABLE_VENDOR_RIL_SERVICE := true
 
+# A16 QPR2 dropped com.android.internal.telephony.metrics.TelephonyMetrics from
+# telephony-common, but the stock IMS stack resolves it eagerly: the ImsRILAdapter
+# and MwiRIL constructors call TelephonyMetrics.getInstance(). Keep the stub on the
+# boot classpath. Nothing to inherit on lineage-23.0 and lineage-23.1, where the
+# class is still part of telephony-common.
+$(call inherit-product-if-exists, hardware/lineage/compat/frameworks/compat.mk)
+
 # Ramdisk
 PRODUCT_PACKAGES += \
     fstab.mt6895 \
