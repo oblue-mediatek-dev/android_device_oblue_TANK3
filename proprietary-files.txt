@@ -99,7 +99,9 @@ vendor/lib64/libaaa_flickerutil.so
 vendor/lib64/libaedv.so
 vendor/lib64/libaispq.so
 vendor/lib64/libapu_mdw.so
-vendor/lib64/libc++.so
+# libc++ is vendor_available in AOSP and therefore already installed to
+# /vendor/lib64/libc++.so by the platform; a second prebuilt with that name
+# makes the module resolve its own default STL dependency back to itself.
 vendor/lib64/libcam.halsensor.hwintegration_mt6789.so
 vendor/lib64/libcam.halsensor.hwintegration_mt6895.so
 vendor/lib64/libcam.seninfn3d.so
