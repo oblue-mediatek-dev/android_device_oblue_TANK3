@@ -419,6 +419,8 @@ vendor/etc/audio_policy_configuration_a2dp_offload_enable_cg_enable.xml
 vendor/etc/audio_policy_configuration_a2dp_offload_enable_cg_enable_bms_enable.xml
 vendor/etc/audio_policy_configuration_bluetooth_legacy_hal.xml
 vendor/etc/audio_policy_volumes.xml
+vendor/etc/aurisys_config.xml
+vendor/etc/aurisys_config_adsp.xml
 vendor/etc/bluetooth_a2dp_offload_ums_offload_audio_policy_configuration.xml
 vendor/etc/bluetooth_audio_policy_configuration.xml
 vendor/etc/bluetooth_offload_audio_policy_configuration.xml
@@ -557,6 +559,8 @@ vendor/etc/audio_param/VolumeGainMap_AudioParam.xml
 vendor/etc/audio_param/VolumeGainMap_ParamUnitDesc.xml
 vendor/etc/audio_param/Volume_AudioParam.xml
 vendor/etc/audio_param/Volume_ParamUnitDesc.xml
+vendor/etc/smartpa_param/SmartPaVendor1_AudioParam.dat
+vendor/etc/smartpa_param/SmartPaVendor1_AudioParam.dat.sig
 
 # Audio blobs
 vendor/lib64/android.hardware.audio.common-V3-ndk.so
@@ -634,6 +638,7 @@ vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so
 vendor/lib64/libflatbuffers-cpp.so
 vendor/lib64/libfmq.so
 vendor/lib64/libhidltransport.so
+vendor/lib64/lib_iir.so
 vendor/lib64/libmedia_helper.so
 vendor/lib64/libmediautils_vendor.so
 vendor/lib64/libmemunreachable.so
