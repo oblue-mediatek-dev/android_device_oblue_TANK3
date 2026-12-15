@@ -170,6 +170,13 @@ ENABLE_VENDOR_RIL_SERVICE := true
 # class is still part of telephony-common.
 $(call inherit-product-if-exists, hardware/lineage/compat/frameworks/compat.mk)
 
+# libsink was linked against a libaudioclient that still exported the AudioTrack
+# constructor before opPackageName was appended to it. hardware/lineage/compat
+# provides that exact mangled name and forwards to the current constructor, so
+# put it on the blob's DT_NEEDED list rather than let libimsma fail to load.
+PRODUCT_PACKAGES += \
+    libaudioclient_shim
+
 # MediaTek overlays
 # mssi.mk gates MssiCarrierConfigOverlay, the telephony overlays and the 5G one
 # on ENABLE_VENDOR_RIL_SERVICE, and the Wi-Fi ones on TARGET_BOARD_PLATFORM.
