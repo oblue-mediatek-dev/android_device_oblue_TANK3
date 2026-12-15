@@ -10,6 +10,21 @@ vendor.audio.powerhal.power.ul=true
 vendor.audio.usb.iems.period_us=5000
 vendor.audio.usb.super_hifi=true
 
+# Camera
+# The stock vendor build.prop sets vendor.camera.mdp.cz.enable and
+# vendor.camera.mdp.dre.enable twice, 0 near the top and 1 further down. The
+# later assignment wins, so the effective values are 1 and 1.
+camera.disable_zsl_mode=1
+persist.vendor.camera3.pipeline.bufnum.min.high_ram.imgo=8
+ro.camera.disableHeicUltraHDR=false
+ro.vendor.camera.aishutter.support=1
+ro.vendor.camera.directfdyuv.support=1
+ro.vendor.camera.insensorzoom.support=0
+ro.vendor.camera.isp.support.colorspace=0
+vendor.camera.mdp.cz.enable=1
+vendor.camera.mdp.dre.enable=1
+vendor.mtk.camera.app.fd.video=1
+
 # Connectivity
 persist.vendor.connsys.chipid=-1
 persist.vendor.connsys.coredump.path.bt=/data/vendor/connsyslog/bt/
