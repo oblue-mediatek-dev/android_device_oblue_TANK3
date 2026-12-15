@@ -82,8 +82,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.audio-V1-ndk
 
-# The stock effect config points at MediaTek's private effect libraries, which
-# only ever shipped in system_ext. Point it at the AOSP implementations instead.
+# Stock config, byte for byte. It names the MediaTek preprocessing libraries
+# (libaecsw_mtk and friends) that live in vendor/lib64/soundfx, so those are
+# shipped as blobs alongside it rather than built from source.
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/audio/audio_effects_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects_config.xml
 

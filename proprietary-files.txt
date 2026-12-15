@@ -558,6 +558,46 @@ vendor/etc/audio_param/VolumeGainMap_AudioParam.xml
 vendor/etc/audio_param/VolumeGainMap_ParamUnitDesc.xml
 vendor/etc/audio_param/Volume_AudioParam.xml
 vendor/etc/audio_param/Volume_ParamUnitDesc.xml
+
+# Audio effects
+# vendor/etc/audio_effects_config.xml names these by bare file name and the
+# MediaTek effect HAL prepends /vendor/lib64/soundfx when it loads them.
+vendor/lib64/libvibratorutils.so
+vendor/lib64/soundfx/libaecsw.so
+vendor/lib64/soundfx/libaecsw_mtk.so
+vendor/lib64/soundfx/libagc1sw.so
+vendor/lib64/soundfx/libagc1sw_mtk.so
+vendor/lib64/soundfx/libagc2sw.so
+vendor/lib64/soundfx/libagc2sw_mtk.so
+vendor/lib64/soundfx/libaudiopreprocessing.so
+vendor/lib64/soundfx/libbassboostsw.so
+vendor/lib64/soundfx/libbundleaidl.so
+vendor/lib64/soundfx/libbundlewrapper.so
+vendor/lib64/soundfx/libdownmix.so
+vendor/lib64/soundfx/libdownmixaidl.so
+vendor/lib64/soundfx/libdynamicsprocessingaidl.so
+vendor/lib64/soundfx/libdynproc.so
+vendor/lib64/soundfx/libeffectproxy.so
+vendor/lib64/soundfx/libenvreverbsw.so
+vendor/lib64/soundfx/libequalizersw.so
+vendor/lib64/soundfx/libextensioneffect.so
+vendor/lib64/soundfx/libhapticgenerator.so
+vendor/lib64/soundfx/libhapticgeneratoraidl.so
+vendor/lib64/soundfx/libldnhncr.so
+vendor/lib64/soundfx/libloudnessenhanceraidl.so
+vendor/lib64/soundfx/libnssw.so
+vendor/lib64/soundfx/libnssw_mtk.so
+vendor/lib64/soundfx/libpreprocessingaidl.so
+vendor/lib64/soundfx/libpreprocessingaidl_mtk.so
+vendor/lib64/soundfx/libpresetreverbsw.so
+vendor/lib64/soundfx/libreverbaidl.so
+vendor/lib64/soundfx/libreverbwrapper.so
+vendor/lib64/soundfx/libspatializer.so
+vendor/lib64/soundfx/libspatializeraidl.so
+vendor/lib64/soundfx/libvirtualizersw.so
+vendor/lib64/soundfx/libvisualizer.so
+vendor/lib64/soundfx/libvisualizeraidl.so
+vendor/lib64/soundfx/libvolumesw.so
 vendor/etc/smartpa_param/SmartPaVendor1_AudioParam.dat
 vendor/etc/smartpa_param/SmartPaVendor1_AudioParam.dat.sig
 
