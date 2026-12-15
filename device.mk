@@ -75,6 +75,13 @@ PRODUCT_PACKAGES += \
     libvisualizeraidl \
     libvolumesw
 
+# The audio HAL itself stays a prebuilt on this device, so nothing links the
+# MediaTek AIDL interface library and pulls it in on its own. Both
+# android.hardware.audio.service-aidl.mediatek and
+# vendor.mediatek.hardware.audio-impl.so have it in their DT_NEEDED lists.
+PRODUCT_PACKAGES += \
+    vendor.mediatek.hardware.audio-V1-ndk
+
 # The stock effect config points at MediaTek's private effect libraries, which
 # only ever shipped in system_ext. Point it at the AOSP implementations instead.
 PRODUCT_COPY_FILES += \

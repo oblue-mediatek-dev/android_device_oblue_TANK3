@@ -648,7 +648,6 @@ vendor/lib64/libvow_comp_test.so
 vendor/lib64/libxml2.so
 vendor/lib64/mt6895/libmtk_drvb.so
 vendor/lib64/soundfx/libaudiopreprocessing.so
-vendor/lib64/vendor.mediatek.hardware.audio-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so
