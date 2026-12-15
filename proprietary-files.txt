@@ -639,6 +639,16 @@ vendor/lib64/hw/audio.primary.mt6895.so;SYMLINK=vendor/lib64/hw/audio.primary.me
 vendor/lib64/hw/audio.r_submix.mt6895.so;SYMLINK=vendor/lib64/hw/audio.r_submix.mediatek.so
 vendor/lib64/libmtk_drvb.so;SYMLINK=vendor/lib64/mt6895/libmtk_drvb.so
 
+# Bluetooth
+vendor/bin/hw/android.hardware.bluetooth-service-mediatek
+vendor/etc/init/android.hardware.bluetooth-service-mediatek.rc
+vendor/etc/permissions/android.hardware.bluetooth_le.prebuilt.xml
+vendor/etc/vintf/manifest/android.hardware.bluetooth-service-mediatek.xml
+vendor/lib64/android.hardware.bluetooth-V1-ndk.so
+vendor/lib64/libbluetooth_mtk.so
+vendor/lib64/libbluetooth_mtk_pure.so
+vendor/lib64/libbt-vendor.so
+
 # Power
 vendor/bin/hw/vendor.mediatek.hardware.mtkpower-service.mediatek
 vendor/bin/hw/vendor.mediatek.hardware.mtkpower_applist-service.mediatek
