@@ -102,6 +102,9 @@ PRODUCT_COPY_FILES += \
 # Overlay
 $(call inherit-product-if-exists, hardware/mediatek/overlay/mssi.mk)
 
+PRODUCT_PACKAGES += \
+    FrameworksResOverlay
+
 # Media
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/media/media_codecs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs.xml \

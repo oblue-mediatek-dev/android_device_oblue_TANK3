@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Brightness range. Left at -2 the framework falls back to the integer
+         settings, which carry the raw panel value; the stock configuration
+         states the float range explicitly instead. -->
+    <dimen name="config_screenBrightnessSettingMinimumFloat">0.0</dimen>
+    <dimen name="config_screenBrightnessSettingMaximumFloat">1.0</dimen>
+    <dimen name="config_screenBrightnessSettingDefaultFloat">0.4</dimen>
+
+    <!-- Panel value used while dozing, out of 255. -->
+    <integer name="config_screenBrightnessDoze">5</integer>
+
+    <!-- The device is navigated entirely on screen. -->
+    <bool name="config_showNavigationBar">true</bool>
+
+    <!-- Suspend and interactivity follow the power state, not the display. -->
+    <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
+    <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
+
+    <!-- Two physical SIM slots. -->
+    <integer name="config_num_physical_slots">2</integer>
+
+    <!-- Autobrightness reads the ambient light sensor. -->
+    <string name="config_displayLightSensorType" translatable="false">android.sensor.light</string>
+
+    <!-- Microphone toggle is wired to the audio path, the camera one is not,
+         which is how the device shipped. -->
+    <bool name="config_supportsMicToggle">true</bool>
+    <bool name="config_supportsCamToggle">false</bool>
+</resources>
