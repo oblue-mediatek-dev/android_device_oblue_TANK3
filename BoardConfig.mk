@@ -152,6 +152,13 @@ TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/init/fstab.mt6895
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 TARGET_USERIMAGES_USE_F2FS := true
 
+# The res-xxhdpi assets that TARGET_SCREEN_DENSITY would select do not fit this
+# panel: logo_image and fastbootd are 768x480 there against 512x320 in
+# res-xhdpi, and error_text is 492x7600 against 330x5111. Use xhdpi. This has
+# to be a bucket name, since build/make/core/Makefile:2481 only filters %dpi and
+# a number here would silently fall through to mdpi.
+TARGET_RECOVERY_DENSITY := xhdpi
+
 # Properties
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/properties/product.prop
 TARGET_SYSTEM_EXT_PROP += $(DEVICE_PATH)/configs/properties/system_ext.prop
