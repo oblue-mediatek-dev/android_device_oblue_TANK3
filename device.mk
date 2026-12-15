@@ -129,6 +129,7 @@ PRODUCT_PACKAGES += \
     init.cgroup.rc \
     init.connectivity.common.rc \
     init.connectivity.rc \
+    init.media_c2.rc \
     init.modem.rc \
     init.mt6895.rc \
     init.mt6895.usb.rc \

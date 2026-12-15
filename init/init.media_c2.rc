@@ -1,0 +1,4 @@
+# The MediaTek codec2 service does not encode reliably until it has been
+# started a second time, so bounce it once the boot has settled.
+on property:sys.boot_completed=1
+    restart android-hardware-media-c2-hal
