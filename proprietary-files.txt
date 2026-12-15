@@ -112,7 +112,6 @@ vendor/lib64/libcamalgo.platform.so
 vendor/lib64/libcamalgo.utility.so
 vendor/lib64/libcamalgo.warp.so
 vendor/lib64/libcamera2ndk_vendor.so
-vendor/lib64/libcamera_metadata.so
 vendor/lib64/libheichal.so
 vendor/lib64/libimagebuffer_wrapper.so
 vendor/lib64/libimgsensorca.so
