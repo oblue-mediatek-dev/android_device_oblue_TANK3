@@ -27,4 +27,15 @@
             <instance>default</instance>
         </interface>
     </hal>
+    <!-- Same story as the tethering offload HAL: the AIDL NFC HAL only enters
+         the platform matrix above level 6, while the TANK3 manifest is
+         target-level 6. Optional, since NFC is not a boot dependency. -->
+    <hal format="aidl" optional="true">
+        <name>android.hardware.nfc</name>
+        <version>1</version>
+        <interface>
+            <name>INfc</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
 </compatibility-matrix>

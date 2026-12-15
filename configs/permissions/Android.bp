@@ -1,0 +1,14 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// frameworks/native ships modules for android.hardware.nfc, .ese, .hce and
+// .hcef, but not for the uicc-based card emulation feature. The stock image
+// declares it, so carry the file here instead of dropping the feature.
+prebuilt_etc {
+    name: "android.hardware.nfc.uicc.prebuilt.xml",
+    src: "android.hardware.nfc.uicc.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+}
