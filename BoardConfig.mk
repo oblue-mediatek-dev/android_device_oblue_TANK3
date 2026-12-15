@@ -4,6 +4,7 @@
 #
 
 DEVICE_PATH := device/oblue/TANK3
+KERNEL_PATH := device/oblue/TANK3-kernels
 
 # A/B
 AB_OTA_UPDATER := true
@@ -65,6 +66,20 @@ BOARD_MKBOOTIMG_ARGS += --dtb_offset $(BOARD_DTB_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 
 BOARD_MKBOOTIMG_INIT_ARGS += --header_version $(BOARD_INIT_BOOT_HEADER_VERSION)
+
+# Kernel
+# The kernel is a prebuilt package, so stop the lineage kernel build task while
+# keeping the image that package provides
+TARGET_NO_KERNEL_OVERRIDE := true
+
+# The boot image takes the kernel from $(PRODUCT_OUT)/kernel
+LOCAL_KERNEL := $(KERNEL_PATH)/Image.gz
+PRODUCT_COPY_FILES += \
+    $(LOCAL_KERNEL):kernel
+
+# DTBO and DTB
+BOARD_PREBUILT_DTBOIMAGE := $(KERNEL_PATH)/dtbo.img
+BOARD_PREBUILT_DTBIMAGE_DIR := $(KERNEL_PATH)/dtbs
 
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2 bootconfig
 # The device tree bootargs pass console=tty0, so /dev/console is always openable
