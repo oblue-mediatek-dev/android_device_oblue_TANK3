@@ -11,6 +11,18 @@
     <dimen name="config_screenBrightnessSettingMaximumFloat">1.0</dimen>
     <dimen name="config_screenBrightnessSettingDefaultFloat">0.4</dimen>
 
+    <!-- The punch hole. A 1080 px wide frame puts the centre 2 px right of the
+         middle, at x = 542, and 66 px down, with a 40 px radius, so the circle
+         runs from x 502 to 582 and from y 26 to 106. The path is stated with the
+         origin at the top left corner of the display. -->
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M502,66 a40 40 0 1 1 80,0 a40 40 0 1 1 -80,0 @left</string>
+
+    <!-- What the frame reports to apps as the one bounding rect on the top edge:
+         500 to 580 across and 0 to 110 down, which is 80 px wide and 110 px deep.
+         That 110 becomes the top safe inset, so it is what keeps app content out
+         from under the hole rather than the 106 px the circle itself reaches. -->
+    <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false">M500,0 L580,0 L580,110 L500,110 Z @left</string>
+
     <!-- Panel value used while dozing, out of 255. -->
     <integer name="config_screenBrightnessDoze">5</integer>
 
