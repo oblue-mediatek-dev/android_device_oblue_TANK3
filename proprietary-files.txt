@@ -38,7 +38,6 @@ vendor/lib/libDefaultFpsActor.so
 vendor/lib/libFrameRecord.so
 vendor/lib/libNoFpsActor.so
 vendor/lib/libaal_cust.so
-vendor/lib/libaal_key.so
 vendor/lib/libaal_sec.so
 vendor/lib/libcomposer_ext.so
 vendor/lib/libged.so
@@ -92,7 +91,6 @@ vendor/lib64/libDefaultFpsActor.so
 vendor/lib64/libFrameRecord.so
 vendor/lib64/libNoFpsActor.so
 vendor/lib64/libaal_cust.so
-vendor/lib64/libaal_key.so
 vendor/lib64/libaal_sec.so
 vendor/lib64/libcomposer_ext.so
 vendor/lib64/libged.so
