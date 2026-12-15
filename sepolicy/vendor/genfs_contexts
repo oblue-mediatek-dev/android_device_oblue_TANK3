@@ -15,6 +15,18 @@ genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-5/5-0034/11280000.i2c:mt63
 genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-5/5-0034/11280000.i2c:mt6375@34:mtk-gauge/power_supply/ u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-5/5-0034/11280000.i2c:mt6375@34:mtk_gauge/power_supply/ u:object_r:sysfs_batteryinfo:s0
 
+# Extcon.
+#
+# The platform labels only /class/extcon as sysfs_extcon and hands the type
+# to system_server, but the framework reads the cable state through the
+# class symlink, i.e. in the per-device directories, which stay plain sysfs.
+# Stock labels the whole device subtree; the three devices below are the
+# ones this board has in its device tree: the two root extcon_usb nodes and
+# the display port transmitter at /soc/dp_tx@14800000.
+genfscon sysfs /devices/platform/extcon_usb u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/extcon_usb1 u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/soc/14800000.dp_tx/extcon u:object_r:sysfs_extcon:s0
+
 # Wakeup nodes.
 #
 # The stock vendor policy labels every node that sits under a wakeup directory
