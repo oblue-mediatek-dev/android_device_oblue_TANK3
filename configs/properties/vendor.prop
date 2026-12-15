@@ -180,6 +180,11 @@ ro.vendor.pq.mtk_ultra_dimming_support=0
 ro.vendor.pq.mtk_ultra_resolution_support=0
 ro.vendor.pq.mtk_video_transition=0
 
+# DRM
+drm.service.enabled=true
+ro.netflix.bsp_rev=MTK6895-35027-1
+ro.vendor.mtk_widevine_drm_l3_support=1
+
 # Media
 debug.stagefright.c2inputsurface=-1
 media.c2.dmabuf.padding=3072

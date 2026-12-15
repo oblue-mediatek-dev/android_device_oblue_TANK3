@@ -48,4 +48,14 @@
             <regex-instance>[^/]+/[0-9]+</regex-instance>
         </interface>
     </hal>
+    <!-- Level 6 only lists the HIDL DRM HAL (1.3-4). The clearkey service
+         below speaks AIDL, so allow that too. -->
+    <hal format="aidl" optional="true">
+        <name>android.hardware.drm</name>
+        <version>1</version>
+        <interface>
+            <name>IDrmFactory</name>
+            <instance>clearkey</instance>
+        </interface>
+    </hal>
 </compatibility-matrix>

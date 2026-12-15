@@ -980,5 +980,8 @@ vendor/etc/permissions/android.hardware.camera.xml
 vendor/lib64/vendor.mediatek.hardware.power@1.1.so
 vendor/lib64/vendor.mediatek.hardware.power@2.0.so
 
+# Widevine
+vendor/apex/com.google.android.widevine.lazy.apex
+
 # Modules
 vendor/etc/init.insmod.mt6895.cfg
