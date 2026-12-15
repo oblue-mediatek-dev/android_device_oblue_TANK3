@@ -714,5 +714,33 @@ vendor/etc/init/vibrator-mtk-default.rc
 vendor/etc/vibrator-config
 vendor/etc/vintf/manifest/vibrator-mtk-default.xml
 
+# Sensors
+vendor/bin/hw/android.hardware.sensors-service.multihal
+vendor/etc/init/android.hardware.sensors-service-multihal.rc
+vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml
+vendor/lib64/android.hardware.sensors@1.0.so
+vendor/lib64/android.hardware.sensors@2.0.so
+vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so
+vendor/lib64/android.hardware.sensors@2.1.so
+vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so
+vendor/lib64/hw/sensors.dynamic_sensor_hal.so
+vendor/lib64/hw/sensors.mediatek.V2.0.so;SYMLINK=vendor/lib64/hw/sensors.mt6895.so
+vendor/lib64/libhfmanager.so
+vendor/lib64/libhidparser.so
+
+# Sensors permissions
+vendor/etc/permissions/android.hardware.sensor.accelerometer.prebuilt.xml
+vendor/etc/permissions/android.hardware.sensor.barometer.prebuilt.xml
+vendor/etc/permissions/android.hardware.sensor.compass.prebuilt.xml
+vendor/etc/permissions/android.hardware.sensor.gyroscope.prebuilt.xml
+vendor/etc/permissions/android.hardware.sensor.hifi_sensors.prebuilt.xml
+vendor/etc/permissions/android.hardware.sensor.light.prebuilt.xml
+vendor/etc/permissions/android.hardware.sensor.proximity.prebuilt.xml
+vendor/etc/permissions/android.hardware.sensor.stepcounter.prebuilt.xml
+vendor/etc/permissions/android.hardware.sensor.stepdetector.prebuilt.xml
+
+# Sensors firmware
+vendor/firmware/remoteproc_scp
+
 # Modules
 vendor/etc/init.insmod.mt6895.cfg
