@@ -136,6 +136,14 @@ PRODUCT_COPY_FILES += \
 # Platform
 TARGET_BOARD_PLATFORM := mt6895
 
+# Properties
+# The stock vendor/build.prop pins 229 persist.log.tag.* entries, 218 of them
+# at the info level and 11 at debug, and this tree ships none, so every
+# MediaTek tag would run at the default level. The common list covers 222 of
+# the stock ones; the seven it lacks are C2K, RmmNtn and SimultaneousCalling
+# tags, none of whose libraries are in this vendor partition.
+include hardware/mediatek/configs/properties/vendor_logtag.mk
+
 # Radio
 ENABLE_VENDOR_RIL_SERVICE := true
 
