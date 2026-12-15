@@ -123,7 +123,8 @@ PRODUCT_PACKAGES += \
 
 # Overlay
 PRODUCT_PACKAGES += \
-    FrameworksResOverlay
+    FrameworksResOverlay \
+    LineageSettingsOverlay
 
 # Media
 PRODUCT_COPY_FILES += \
