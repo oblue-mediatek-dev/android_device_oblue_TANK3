@@ -113,6 +113,9 @@ PRODUCT_COPY_FILES += \
 # Platform
 TARGET_BOARD_PLATFORM := mt6895
 
+# Radio
+ENABLE_VENDOR_RIL_SERVICE := true
+
 # Ramdisk
 PRODUCT_PACKAGES += \
     fstab.mt6895 \
