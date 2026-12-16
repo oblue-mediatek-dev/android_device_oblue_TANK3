@@ -1104,7 +1104,6 @@ vendor/lib64/libbluetooth_audio_session_control_adapter2.so
 vendor/lib64/libbluetooth_audio_session_control_adapter3.so
 vendor/lib64/libbluetooth_audio_session_mediatek.so
 vendor/lib64/libbwc.so
-vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so
 vendor/lib64/libflatbuffers-cpp.so
 vendor/lib64/libfmq.so
 vendor/lib64/libhidltransport.so
@@ -1134,8 +1133,8 @@ vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so
 vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so
 vendor/lib64/vendor.mediatek.hardware.mbrain-V6-ndk.so
-vendor/lib64/hw/audio.primary.mt6895.so;SYMLINK=vendor/lib64/hw/audio.primary.mediatek.so
-vendor/lib64/hw/audio.r_submix.mt6895.so;SYMLINK=vendor/lib64/hw/audio.r_submix.mediatek.so
+vendor/lib64/hw/audio.primary.mt6895.so
+vendor/lib64/hw/audio.r_submix.mt6895.so
 
 # Bluetooth
 vendor/bin/hw/android.hardware.bluetooth-service-mediatek
