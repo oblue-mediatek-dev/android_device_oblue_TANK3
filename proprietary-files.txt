@@ -828,7 +828,7 @@ vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc
 vendor/etc/permissions/android.hardware.audio.low_latency.xml
 vendor/etc/permissions/android.software.midi.xml
 vendor/etc/vintf/manifest/android.hardware.audio.effect.service-aidl.xml
-vendor/etc/vintf/manifest/android.hardware.audio.service-aidl.xml
+vendor/etc/vintf/manifest/android.hardware.audio.service-aidl.xml:vendor/etc/vintf/manifest/android.hardware.audio.service-aidl.mediatek.xml
 vendor/etc/vintf/manifest/bluetooth_audio.xml
 vendor/firmware/aw883xx_acf.bin
 vendor/firmware/frsm-spk1.bin
